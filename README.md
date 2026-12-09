@@ -59,25 +59,21 @@ I build mobile and web projects, experiment with AI, and explore automation and 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=CarlosPeterDev&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub account statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosPeterDev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9" alt="Most used programming languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=CarlosPeterDev&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub account statistics" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CarlosPeterDev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=C9D1D9" alt="Most used programming languages" />
 </p>
 
 <p align="center">
   <img width="72%" src="https://streak-stats.demolab.com?user=CarlosPeterDev&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9" alt="GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=CarlosPeterDev&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=67E8F9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
-
-## 🏆 Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CarlosPeterDev&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub profile trophies" />
-</p>
-
 ## 🐍 Contribution Journey
+
+<p align="center">
+  <a href="https://github.com/CarlosPeterDev?tab=overview&from=2026-01-01&to=2026-12-31">
+    <img src="https://img.shields.io/badge/Contribution%20history-View%20on%20GitHub-312e81?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history on GitHub" />
+  </a>
+</p>
 
 <p align="center">
   <picture>
