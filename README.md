@@ -34,9 +34,6 @@ The projects that best represent my approach to software: ambitious ideas, hands
 <table>
   <tr>
     <td width="100%" valign="top">
-      <a href="https://github.com/CarlosPeterDev/Vision-OS">
-        <img src="https://raw.githubusercontent.com/CarlosPeterDev/Vision-OS/main/screenshots/headset.png" alt="Nexus Vision OS spatial interface" width="100%">
-      </a>
       <h3>🥽 <a href="https://github.com/CarlosPeterDev/Vision-OS">Nexus Vision OS</a></h3>
       <strong>Spatial Computing for Android</strong>
       <p>Turn your Android phone into an immersive spatial workspace.</p>
@@ -50,11 +47,6 @@ The projects that best represent my approach to software: ambitious ideas, hands
   </tr>
   <tr>
     <td width="100%" valign="top">
-      <p align="center">
-        <a href="https://christmas-2027-carlos.vercel.app/">
-          <img src="https://raw.githubusercontent.com/CarlosPeterDev/Christmas-2027/main/docs/screenshots/games.png" alt="Christmas 2027 interactive games" width="65%">
-        </a>
-      </p>
       <h3>🎄 <a href="https://github.com/CarlosPeterDev/Christmas-2027">Christmas 2027</a></h3>
       <strong>An Interactive Christmas World</strong>
       <p>A festive world of games, creative tools, 3D graphics, and hand tracking.</p>
@@ -68,9 +60,6 @@ The projects that best represent my approach to software: ambitious ideas, hands
   </tr>
   <tr>
     <td width="100%" valign="top">
-      <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">
-        <img src="https://img.shields.io/badge/Gemini%20Skill-PNGTuber%20Video%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini Skill — PNGTuber Video Studio" width="100%">
-      </a>
       <h3>🎬 <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">PNGTuber Video Studio</a></h3>
       <strong>AI Motion-Graphics Studio · Gemini Task Mode</strong>
       <p>Turn a photo into a reusable 30+ GIF character library and create polished Shorts, Reels, and explainers.</p>
