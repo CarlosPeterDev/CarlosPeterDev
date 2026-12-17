@@ -23,6 +23,8 @@ I'm **Carlos Peter**, an independent software developer from Egypt 🇪🇬 who 
 
 I build mobile and web experiences, experiment with AI, and explore automation, 3D graphics, and open-source development. I learn by building, testing real ideas, and improving them step by step.
 
+My top featured projects include <a href="https://github.com/CarlosPeterDev/Vision-OS">Nexus Vision OS</a>, <a href="https://github.com/CarlosPeterDev/Christmas-2027">Christmas 2027</a>, and <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">PNGTuber Video Studio</a>.
+
 > **I don't just imagine what technology could do — I try to build it.**
 
 ## 🚀 Flagship Projects
@@ -31,7 +33,7 @@ The projects that best represent my approach to software: ambitious ideas, hands
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/CarlosPeterDev/Vision-OS">
         <img src="https://raw.githubusercontent.com/CarlosPeterDev/Vision-OS/main/screenshots/headset.png" alt="Nexus Vision OS spatial interface" width="100%">
       </a>
@@ -46,7 +48,7 @@ The projects that best represent my approach to software: ambitious ideas, hands
       </ul>
       <a href="https://github.com/CarlosPeterDev/Vision-OS/releases/latest">⬇ Download APK</a> · <a href="https://github.com/CarlosPeterDev/Vision-OS">Explore repository</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://christmas-2027-carlos.vercel.app/">
         <img src="https://raw.githubusercontent.com/CarlosPeterDev/Christmas-2027/main/docs/screenshots/games.png" alt="Christmas 2027 interactive games" width="100%">
       </a>
@@ -60,6 +62,21 @@ The projects that best represent my approach to software: ambitious ideas, hands
         <li>MediaPipe hand tracking, Arabic/English, and offline PWA support.</li>
       </ul>
       <a href="https://christmas-2027-carlos.vercel.app/">▶ Try it live</a> · <a href="https://github.com/CarlosPeterDev/Christmas-2027">Explore repository</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">
+        <img src="https://img.shields.io/badge/Gemini%20Skill-PNGTuber%20Video%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini Skill — PNGTuber Video Studio" width="100%">
+      </a>
+      <h3>🎬 <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">PNGTuber Video Studio</a></h3>
+      <strong>AI Motion-Graphics Studio (Gemini Task Mode Only)</strong>
+      <p>A self-contained Gemini skill that turns any photo into a reusable 30+ GIF full-body character library in Google Drive and produces pro Shorts, Reels, and explainers.</p>
+      <ul>
+        <li>Google Drive 30+ full-body talking GIF marketplace.</li>
+        <li>Syllable-rate lip-sync &amp; strict directional pointing.</li>
+        <li>One-time onboarding saved to persistent memory.</li>
+        <li>Frosted-glass Bento UI, RTL shaping, SFX &amp; -14 LUFS audio.</li>
+      </ul>
+      <a href="https://gemini.google.com/customize/skills/d/19EupNvm_A9aO_GxdrBkUquVqwCiJpPFm?usp=sharing">✨ Add to Gemini</a> · <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">Explore repository</a>
     </td>
   </tr>
 </table>
