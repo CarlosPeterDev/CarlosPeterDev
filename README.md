@@ -50,9 +50,11 @@ The projects that best represent my approach to software: ambitious ideas, hands
   </tr>
   <tr>
     <td width="100%" valign="top">
-      <a href="https://christmas-2027-carlos.vercel.app/">
-        <img src="https://raw.githubusercontent.com/CarlosPeterDev/Christmas-2027/main/docs/screenshots/games.png" alt="Christmas 2027 interactive games" width="100%">
-      </a>
+      <p align="center">
+        <a href="https://christmas-2027-carlos.vercel.app/">
+          <img src="https://raw.githubusercontent.com/CarlosPeterDev/Christmas-2027/main/docs/screenshots/games.png" alt="Christmas 2027 interactive games" width="65%">
+        </a>
+      </p>
       <h3>🎄 <a href="https://github.com/CarlosPeterDev/Christmas-2027">Christmas 2027</a></h3>
       <strong>An Interactive Christmas World</strong>
       <p>A festive world of games, creative tools, 3D graphics, and hand tracking.</p>
