@@ -64,8 +64,6 @@ The projects that best represent my approach to software: ambitious ideas, hands
   </tr>
   <tr>
     <td width="100%" valign="top">
-      <h3>🎄 <a href="https://github.  <tr>
-    <td width="100%" valign="top">
       <h3>🎬 <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">PNGTuber Video Studio</a></h3>
       <strong>AI Motion-Graphics Studio · Gemini Task Mode</strong>
       <p>Turn a photo into a reusable 30+ GIF character library and create polished Shorts, Reels, and explainers.</p>
