@@ -23,7 +23,7 @@ I'm **Carlos Peter**, an independent software developer from Egypt 🇪🇬 who 
 
 I build mobile and web experiences, experiment with AI, and explore automation, 3D graphics, and open-source development. I learn by building, testing real ideas, and improving them step by step.
 
-My top featured projects include <a href="https://github.com/CarlosPeterDev/Vision-OS">Nexus Vision OS</a>, <a href="https://github.com/CarlosPeterDev/Christmas-2027">Christmas 2027</a>, and <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">PNGTuber Video Studio</a>.
+My top featured projects include <a href="https://github.com/CarlosPeterDev/phone-use">Phone Use</a>, <a href="https://github.com/CarlosPeterDev/Vision-OS">Nexus Vision OS</a>, <a href="https://github.com/CarlosPeterDev/Christmas-2027">Christmas 2027</a>, and <a href="https://github.com/CarlosPeterDev/pngtuber-video-studio">PNGTuber Video Studio</a>.
 
 > **I don't just imagine what technology could do — I try to build it.**
 
@@ -32,6 +32,19 @@ My top featured projects include <a href="https://github.com/CarlosPeterDev/Visi
 The projects that best represent my approach to software: ambitious ideas, hands-on engineering, and experiences people can actually explore.
 
 <table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>📱 <a href="https://github.com/CarlosPeterDev/phone-use">Phone Use</a></h3>
+      <strong>Your AI. Your Android phone. Your rules.</strong>
+      <p>An MCP server that runs on the phone itself, so the AI app you already use can operate it, with your approval for sensitive actions.</p>
+      <ul>
+        <li>One <code>phone</code> tool: read the screen, tap, type, open apps and manage files.</li>
+        <li>No computer, Termux, domain or API key.</li>
+        <li>Allow once, Always allow or Deny, plus an on-device activity log.</li>
+      </ul>
+      <a href="https://github.com/CarlosPeterDev/phone-use/releases/latest">⬇ Download APK</a> · <a href="https://github.com/CarlosPeterDev/phone-use">Explore repository</a>
+    </td>
+  </tr>
   <tr>
     <td width="100%" valign="top">
       <h3>🥽 <a href="https://github.com/CarlosPeterDev/Vision-OS">Nexus Vision OS</a></h3>
