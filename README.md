@@ -43,6 +43,10 @@ The projects that best represent my approach to software: ambitious ideas, hands
         <li>100+ offline Arabic and English voice commands.</li>
       </ul>
       <a href="https://github.com/CarlosPeterDev/Vision-OS/releases/latest">⬇ Download APK</a> · <a href="https://github.com/CarlosPeterDev/Vision-OS">Explore repository</a>
+      <p>
+        <img src="https://img.shields.io/github/downloads/CarlosPeterDev/Vision-OS/v0.1.70-dev/NexusVisionOS-0.1.70.apk?style=for-the-badge&label=v0.1.70%20APK%20downloads&logo=android" alt="v0.1.70 APK downloads">
+        <img src="https://img.shields.io/github/downloads/CarlosPeterDev/Vision-OS/v0.1.85-dev/NexusVisionOS-0.1.85.apk?style=for-the-badge&label=Latest%20APK%20downloads&logo=android" alt="Latest APK downloads">
+      </p>
     </td>
   </tr>
   <tr>
