@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate circuit contribution animation
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: contribution-snake
+  group: contribution-circuit
   cancel-in-progress: true
 
 jobs:
@@ -20,13 +20,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate contribution grid snake
-        uses: Platane/snk@v3
+      - name: Generate Circuit contribution animation
+        uses: Sur1ive/contribution-fx@v1
         with:
           github_user_name: CarlosPeterDev
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/circuit.svg?theme=circuit
+            dist/circuit-dark.svg?theme=circuit&mode=dark
 
       - name: Publish animation to output branch
         uses: peaceiris/actions-gh-pages@v4
