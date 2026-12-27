@@ -8,14 +8,12 @@
 </a>
 
 <p>
-  <a href="https://github.com/CarlosPeterDev"><img src="https://img.shields.io/badge/GitHub-CarlosPeterDev-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <a href="https://github.com/CarlosPeterDev?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-312e81?style=for-the-badge&logo=github" alt="Explore projects" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.omniconvert.carlospeter"><img src="https://img.shields.io/badge/Google_Play-OmniConvert-166534?style=for-the-badge&logo=googleplay&logoColor=white" alt="OmniConvert on Google Play" /></a>
+  <a href="https://github.com/CarlosPeterDev"><img src="https://img.shields.io/badge/GitHub-CarlosPeterDev-111827?style=for-the-badge&logo=github&logoColor=white&cacheSeconds=86400" alt="GitHub profile" /></a>
+  <a href="https://github.com/CarlosPeterDev?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-312e81?style=for-the-badge&logo=github&cacheSeconds=86400" alt="Explore projects" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.omniconvert.carlospeter"><img src="https://img.shields.io/badge/Google_Play-OmniConvert-166534?style=for-the-badge&logo=googleplay&logoColor=white&cacheSeconds=86400" alt="OmniConvert on Google Play" /></a>
 </p>
 
 </div>
-
----
 
 ## 👋 About Me
 
@@ -57,8 +55,8 @@ The projects that best represent my approach to software: ambitious ideas, hands
       </ul>
       <a href="https://github.com/CarlosPeterDev/Vision-OS/releases/latest">⬇ Download APK</a> · <a href="https://github.com/CarlosPeterDev/Vision-OS">Explore repository</a>
       <p>
-        <img src="https://img.shields.io/github/downloads/CarlosPeterDev/Vision-OS/v0.1.70-dev/NexusVisionOS-0.1.70.apk?style=for-the-badge&label=v0.1.70%20APK%20downloads&logo=android" alt="v0.1.70 APK downloads">
-        <img src="https://img.shields.io/github/downloads/CarlosPeterDev/Vision-OS/v0.1.85-dev/NexusVisionOS-0.1.85.apk?style=for-the-badge&label=Latest%20APK%20downloads&logo=android" alt="Latest APK downloads">
+        <img src="https://img.shields.io/github/downloads/CarlosPeterDev/Vision-OS/v0.1.70-dev/NexusVisionOS-0.1.70.apk?style=for-the-badge&label=v0.1.70%20APK%20downloads&logo=android&cacheSeconds=3600" alt="v0.1.70 APK downloads">
+        <img src="https://img.shields.io/github/downloads/CarlosPeterDev/Vision-OS/v0.1.85-dev/NexusVisionOS-0.1.85.apk?style=for-the-badge&label=Latest%20APK%20downloads&logo=android&cacheSeconds=3600" alt="Latest APK downloads">
       </p>
     </td>
   </tr>
@@ -94,7 +92,7 @@ The projects that best represent my approach to software: ambitious ideas, hands
   </tr>
   <tr>
     <td width="50%">
-      <h3>⚙️ Automation</h3>
+      <h3>⚙ Automation</h3>
       Development workflows, testing, tooling, and repeatable release pipelines.
     </td>
     <td width="50%">
@@ -104,7 +102,7 @@ The projects that best represent my approach to software: ambitious ideas, hands
   </tr>
 </table>
 
-## 🛠️ Technologies & Tools
+## 🛠 Technologies & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,dart,flutter,git,github,vscode,linux&perline=6" alt="Technologies and development tools" />
@@ -118,14 +116,14 @@ The projects that best represent my approach to software: ambitious ideas, hands
 </p>
 
 <p align="center">
-  <img width="72%" src="https://streak-stats.demolab.com?user=CarlosPeterDev&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9" alt="GitHub contribution streak" />
+  <img width="72%" src="./profile/streak.svg" alt="GitHub contribution streak" />
 </p>
 
 ## 🐍 Contribution Journey
 
 <p align="center">
   <a href="https://github.com/CarlosPeterDev?tab=overview&from=2026-01-01&to=2026-12-31">
-    <img src="https://img.shields.io/badge/Contribution%20history-View%20on%20GitHub-312e81?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history on GitHub" />
+    <img src="https://img.shields.io/badge/Contribution%20history-View%20on%20GitHub-312e81?style=for-the-badge&logo=github&logoColor=white&cacheSeconds=86400" alt="View contribution history on GitHub" />
   </a>
 </p>
 
@@ -156,9 +154,6 @@ A conversion app project available on Google Play.
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
 </p>
-
----
-
 <div align="center">
 
 ### 💡 Always learning. Always experimenting. Always building.
