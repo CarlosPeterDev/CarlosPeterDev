@@ -8,9 +8,9 @@
 </a>
 
 <p>
-  <a href="https://github.com/CarlosPeterDev"><img src="https://img.shields.io/badge/GitHub-CarlosPeterDev-111827?style=for-the-badge&logo=github&logoColor=white&cacheSeconds=86400" alt="GitHub profile" /></a>
-  <a href="https://github.com/CarlosPeterDev?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-312e81?style=for-the-badge&logo=github&cacheSeconds=86400" alt="Explore projects" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.omniconvert.carlospeter"><img src="https://img.shields.io/badge/Google_Play-OmniConvert-166534?style=for-the-badge&logo=googleplay&logoColor=white&cacheSeconds=86400" alt="OmniConvert on Google Play" /></a>
+  <a href="https://github.com/CarlosPeterDev"><img src="./profile/badges/github-profile.svg" alt="GitHub profile" /></a>
+  <a href="https://github.com/CarlosPeterDev?tab=repositories"><img src="./profile/badges/explore-projects.svg" alt="Explore projects" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.omniconvert.carlospeter"><img src="./profile/badges/omniconvert-play.svg" alt="OmniConvert on Google Play" /></a>
 </p>
 
 </div>
@@ -55,8 +55,8 @@ The projects that best represent my approach to software: ambitious ideas, hands
       </ul>
       <a href="https://github.com/CarlosPeterDev/Vision-OS/releases/latest">⬇ Download APK</a> · <a href="https://github.com/CarlosPeterDev/Vision-OS">Explore repository</a>
       <p>
-        <img src="https://img.shields.io/github/downloads/CarlosPeterDev/Vision-OS/v0.1.70-dev/NexusVisionOS-0.1.70.apk?style=for-the-badge&label=v0.1.70%20APK%20downloads&logo=android&cacheSeconds=3600" alt="v0.1.70 APK downloads">
-        <img src="https://img.shields.io/github/downloads/CarlosPeterDev/Vision-OS/v0.1.85-dev/NexusVisionOS-0.1.85.apk?style=for-the-badge&label=Latest%20APK%20downloads&logo=android&cacheSeconds=3600" alt="Latest APK downloads">
+        <img src="./profile/badges/visionos-v0.1.70-downloads.svg" alt="v0.1.70 APK downloads">
+        <img src="./profile/badges/visionos-latest-downloads.svg" alt="Latest APK downloads">
       </p>
     </td>
   </tr>
@@ -123,7 +123,7 @@ The projects that best represent my approach to software: ambitious ideas, hands
 
 <p align="center">
   <a href="https://github.com/CarlosPeterDev?tab=overview&from=2026-01-01&to=2026-12-31">
-    <img src="https://img.shields.io/badge/Contribution%20history-View%20on%20GitHub-312e81?style=for-the-badge&logo=github&logoColor=white&cacheSeconds=86400" alt="View contribution history on GitHub" />
+    <img src="./profile/badges/contribution-history.svg" alt="View contribution history on GitHub" />
   </a>
 </p>
 

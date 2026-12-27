@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile-assets
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -24,9 +28,60 @@ jobs:
           path: profile/streak.svg
           token: ${{ github.token }}
 
-      - name: Commit generated streak stats
+      - name: Update Vision OS APK download badges
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, urllib.request
+
+          def make_badge(label, value, out_path):
+              val_str = str(value)
+              val_w = max(44, len(val_str) * 9 + 20)
+              label_w = 174
+              total_w = label_w + val_w
+              svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="28" role="img" aria-label="{label}: {val_str}">
+            <title>{label}: {val_str}</title>
+            <g shape-rendering="crispEdges">
+              <rect width="{label_w}" height="28" fill="#555555"/>
+              <rect x="{label_w}" width="{val_w}" height="28" fill="#2563eb"/>
+            </g>
+            <g transform="translate(8, 7) scale(0.5833)" fill="#3ddc84">
+              <path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/>
+            </g>
+            <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="10">
+              <text x="96" y="17.5" letter-spacing="0.6">{label}</text>
+              <text x="{label_w + val_w / 2}" y="17.5" font-weight="bold" letter-spacing="0.6">{val_str}</text>
+            </g>
+          </svg>
+          '''
+              with open(out_path, "w", encoding="utf-8") as f:
+                  f.write(svg)
+
+          req = urllib.request.Request(
+              "https://api.github.com/repos/CarlosPeterDev/Vision-OS/releases?per_page=10",
+              headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"},
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              releases = json.loads(resp.read().decode())
+
+          os.makedirs("profile/badges", exist_ok=True)
+          for r in releases:
+              tag = r.get("tag_name")
+              for a in r.get("assets", []):
+                  if tag == "v0.1.70-dev" and a["name"] == "NexusVisionOS-0.1.70.apk":
+                      make_badge("V0.1.70 APK DOWNLOADS", a["download_count"], "profile/badges/visionos-v0.1.70-downloads.svg")
+                  elif tag == "v0.1.85-dev" and a["name"] == "NexusVisionOS-0.1.85.apk":
+                      make_badge("LATEST APK DOWNLOADS", a["download_count"], "profile/badges/visionos-latest-downloads.svg")
+          EOF
+
+      - name: Commit generated profile assets
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/streak.svg
-          git diff --cached --quiet || (git commit -m "Update streak stats SVG" && git push)
+          git add profile/streak.svg profile/badges/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update streak stats and APK download badges"
+            git pull --rebase origin main
+            git push
+          fi
