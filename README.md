@@ -11,6 +11,7 @@
   <a href="https://github.com/CarlosPeterDev"><img src="./profile/badges/github-profile.svg" alt="GitHub profile" /></a>
   <a href="https://github.com/CarlosPeterDev?tab=repositories"><img src="./profile/badges/explore-projects.svg" alt="Explore projects" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.omniconvert.carlospeter"><img src="./profile/badges/omniconvert-play.svg" alt="OmniConvert on Google Play" /></a>
+  <a href="https://gitshine.com/worth/CarlosPeterDev"><img src="https://gitshine.com/card/CarlosPeterDev?layout=worth" alt="CarlosPeterDev GitHub worth" /></a>
 </p>
 
 </div>
