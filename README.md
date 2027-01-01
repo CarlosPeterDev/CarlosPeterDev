@@ -132,8 +132,10 @@ The projects that best represent my approach to software: ambitious ideas, hands
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CarlosPeterDev/CarlosPeterDev/output/circuit-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CarlosPeterDev/CarlosPeterDev/output/circuit.svg" />
-    <img alt="Animated Circuit-style GitHub contribution graph" src="https://raw.githubusercontent.com/CarlosPeterDev/CarlosPeterDev/output/circuit.svg" width="100%" />
+    <img alt="Animated Circuit-style GitHub contribution graph for calendar year 2027" src="https://raw.githubusercontent.com/CarlosPeterDev/CarlosPeterDev/output/circuit.svg" width="100%" />
   </picture>
+  <br />
+  <sub>Calendar year: January 1 – December 31, 2027 · refreshed daily</sub>
 </p>
 
 ## 🚀 Featured App
