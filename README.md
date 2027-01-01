@@ -120,10 +120,10 @@ The projects that best represent my approach to software: ambitious ideas, hands
   <img width="72%" src="./profile/streak.svg" alt="GitHub contribution streak" />
 </p>
 
-## 🐍 Contribution Journey
+## 🐍 2027 Contribution Journey
 
 <p align="center">
-  <a href="https://github.com/CarlosPeterDev?tab=overview&from=2026-01-01&to=2026-12-31">
+  <a href="https://github.com/CarlosPeterDev?tab=overview&from=2027-01-01&to=2027-12-31">
     <img src="./profile/badges/contribution-history.svg" alt="View contribution history on GitHub" />
   </a>
 </p>
