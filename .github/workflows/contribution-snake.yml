@@ -1,4 +1,4 @@
-name: Generate circuit contribution animation
+name: Generate 2027 circuit contribution animation
 
 on:
   push:
@@ -20,13 +20,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate Circuit contribution animation
-        uses: Sur1ive/contribution-fx@v1
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          github_user_name: CarlosPeterDev
-          outputs: |
-            dist/circuit.svg?theme=circuit
-            dist/circuit-dark.svg?theme=circuit&mode=dark
+          node-version: 20
+
+      - name: Get contribution-fx renderer
+        run: git clone --depth 1 --branch v1 https://github.com/Sur1ive/contribution-fx.git .contribution-fx
+
+      - name: Generate 2027-only Circuit contribution animation
+        run: node .github/scripts/generate-2027-contributions.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
 
       - name: Publish animation to output branch
         uses: peaceiris/actions-gh-pages@v4
